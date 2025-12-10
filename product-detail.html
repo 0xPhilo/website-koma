@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Product Detail - KoMa Coffee</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+      rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"/>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec7f13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display text-[#4A2C2A] dark:text-[#F5F0E6]">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+      <div class="layout-container flex h-full grow flex-col">
+        <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <!-- Header -->
+            <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#F5F0E6] dark:border-[#4A2C2A] px-4 sm:px-10 py-3">
+              <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                <a href="index.html" class="flex items-center gap-4">
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg" >
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+                    KoMa Coffee
+                  </h2>
+                </a>
+              </div>
+              <div class="hidden md:flex flex-1 justify-end gap-8">
+                <div class="flex items-center gap-9">
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#products">
+                    Products
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#gallery">
+                    Gallery
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#about">
+                    About
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#testimonials">
+                    Testimonials
+                  </a>
+                </div>
+              </div>
+            </header>
+
+            <!-- Main Content -->
+            <main class="py-8 px-4">
+              <!-- Back Button -->
+              <div class="mb-6">
+                <a 
+                  href="index.html#gallery"
+                  class="inline-flex items-center gap-2 text-[#4A2C2A] dark:text-[#F5F0E6] hover:text-primary dark:hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined">arrow_back</span>
+                  <span>Back to Gallery</span>
+                </a>
+              </div>
+
+              <!-- Product Detail Content -->
+              <div id="product-detail-container" class="max-w-4xl mx-auto">
+                <!-- Content akan dimuat oleh JavaScript -->
+                <div class="text-center py-12">
+                  <div class="animate-pulse">
+                    <div class="h-8 bg-gray-200 dark:bg-gray-700 rounded w-3/4 mx-auto mb-4"></div>
+                    <div class="h-4 bg-gray-200 dark:bg-gray-700 rounded w-1/2 mx-auto mb-8"></div>
+                  </div>
+                </div>
+              </div>
+            </main>
+
+            <!-- Footer -->
+            <footer class="mt-16 border-t border-solid border-[#F5F0E6] dark:border-[#4A2C2A] py-8">
+              <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]">
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight">KoMa Coffee</h2>
+                </div>
+                <div class="flex gap-4 text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  <!-- Social Media Icons -->
+                </div>
+                <p class="text-sm text-center text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  © 2024 KoMa Coffee. All Rights Reserved.
+                </p>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      // Data produk berdasarkan ID dari gallery
+      const productDetails = {
+        1: {
+          title: "Kopi Susu Gula Aren",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuANYpL2cXQ3uASI_oUetGF_cA3LTEfbhFFmr9oWCxt6Mx8HczQPScIwIfO5ktYYEBFwIhkuF3EKXPrD6dzo7ONLuGVn9A-AxjHD6YDEE-JP-FxsfmNaxABBCZkZWQ9fZFvk8iFQhlnX0BAglH9yMXtboAq531JV5Flmhz5s4975xYHxuDgWVbHUAkzwY1hrvLTIGb7oTUe0iv_DAk96b3DgdFDYx4RGro3z-elXU9rYm2IZTR4Pi4BrHUVYp4xAuJARuVL0UtrArQkE",
+          description: "Close-up shot of our signature Kopi Susu Gula Aren bottle with beautiful condensation on the glass, showing the rich dark color of our coffee blend.",
+          fullDescription: "Experience the perfect harmony of bold espresso, creamy milk, and authentic Indonesian palm sugar. Our Kopi Susu Gula Aren is crafted using traditional methods to bring you the authentic taste of Indonesian coffee culture. The natural sweetness of gula aren (palm sugar) complements the robust coffee flavor without being overpowering.",
+          details: [
+            "Made with 100% Indonesian coffee beans",
+            "Sweetened with natural palm sugar",
+            "Perfect balance of sweet and bitter",
+            "Ready-to-drink convenience",
+            "Best served chilled"
+          ]
+        },
+        2: {
+          title: "Classic Kopi Susu",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuD-E_pL6s5U3pyNA3-uKWnfiNaoAc13m9TsBylXNU2ujj4c_2gqrSCiyeROPKBQYYTyk9sT0GNEmQfvbzrjxUNlnNA3N3Z78boqfgVUKWqjvouD5x1rH2pPtCadRZjD-UBhbZ8FZ02m4Vey8ovC5tYLZXXm1cQVEMtsQKhVpFH2AMNKbg8HXlQEs71xPd-8WI7qnUbEZ6sLTx--e-dnVH-zEvKYbFixjP3RJBKMRy70v90I-sR09c2M-JqlcURKfk10vT5U3e5WmLFF",
+          description: "Two bottles of our Classic Kopi Susu placed on a rustic wooden cafe table, capturing the essence of coffee shop vibes.",
+          fullDescription: "Our original Classic Kopi Susu recipe has stood the test of time. Using a special blend of premium Robusta and Arabica beans, this coffee delivers a smooth, rich flavor that true coffee lovers appreciate. It's the perfect daily coffee companion that never disappoints.",
+          details: [
+            "Original recipe since 2018",
+            "Blend of Robusta & Arabica beans",
+            "Medium roast for balanced flavor",
+            "Creamy milk texture",
+            "No artificial preservatives"
+          ]
+        },
+        3: {
+          title: "Hazelnut Latte",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuBJOuIMYZzYIuk8VfH_UYA6Ecu_XlJCNri-Nk0ucBx_EnWG1K5lyXpAgkENdPH-rxxlHFm2dgi6OFA4ITy0nJf0Sv38inuQFIIjjGG5r63DCOnVCLmplPTPjyuNr1QRiynOiQEkmZFIpSuJp1ztSduBYQ4S-zSrKYQsfnefI6ZeYdb9rzkl3U3iqb6BQ2UgBbtRvIiSCCgVddhD0-_B1ubchliKMze2_iQZVQ8C45eEta8SMOjBe42ddp0TRK8MOlo-DksfUDnvBu4k",
+          description: "A satisfied customer enjoying our Hazelnut Latte during a coffee break, showcasing the perfect companion for daily activities.",
+          fullDescription: "Indulge in the comforting aroma and flavor of our Hazelnut Latte. We combine premium espresso with natural hazelnut flavor and creamy milk to create a beverage that's both comforting and invigorating. The subtle nutty notes make this a favorite among those who enjoy flavored coffees.",
+          details: [
+            "Natural hazelnut flavor",
+            "Extra creamy texture",
+            "Perfect for afternoon breaks",
+            "Smooth and aromatic",
+            "Packed with care"
+          ]
+        },
+        4: {
+          title: "Caramel Macchiato",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuBP6vNG6t0owSz95CeWnviNEXSreGU24O1lY3qBQ5HrTWJKPQrR1QOc6sjeR00pYnosHHAZc5VF6ANpPYqBXQ2LCBHDazeizuworaASb35ces_SwKXOlzPRX1YIVptQl9GkGWo2sI0cF6NTBgHUi0r3YOmk9RItJ6TCAlSZcmTAdi2hz_CVUIzM1nqNHmJDH4guueQntHgjRRAIGRnJ4V4xa2CPeo_HGXKcdK-mGgrPNVNqZ3p-phMPnNndbU_UOxPy_L0DOcXk_NiO",
+          description: "Beautiful arrangement showcasing all our coffee flavors together, highlighting the Caramel Macchiato in the center.",
+          fullDescription: "For those with a sweet tooth, our Caramel Macchiato offers the perfect blend of rich espresso, steamed milk, and luxurious caramel. The caramel drizzle adds both visual appeal and an extra layer of sweetness that caramel lovers will adore. This is our most indulgent offering.",
+          details: [
+            "Rich caramel flavor",
+            "Layered drink presentation",
+            "Sweet but not overwhelming",
+            "Perfect dessert coffee",
+            "Luxury in every sip"
+          ]
+        },
+        5: {
+          title: "Work & Coffee Combo",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuB6apRCXijZBRZWTTZMiqqK3pIFZSLKmtVYjsqXpMPgHAD_tlZlujzO-aqS8mUn-1sIIwwZr1FCTf7XgzTfUEq-5WaUlpm9NASJX7eUMcg6vh0etDL-_RR9Fx5PFJTpoWycF27_h-RKESLNP_vB8-B2e9SBk2VJUB4mXt3D6yelGdHZ7DWbYl7GiJQe_fktlkjbcvrB_m4XDbgg4aP1PO5H5R2ER43d-9x0x3WiIF08txb_N5Zsj2ql2ai3a38HxsPsr9M0tYdmmZ40",
+          description: "Our Kopi Susu bottle placed next to a laptop, perfect for work sessions, study time, or creative moments.",
+          fullDescription: "Discover why our coffee is the perfect companion for work and productivity. The convenient bottle design makes it easy to enjoy quality coffee anywhere - at your desk, in meetings, or while studying. The balanced caffeine content provides steady energy without jitters.",
+          details: [
+            "Perfect work companion",
+            "No spill bottle design",
+            "Steady caffeine release",
+            "Convenient for busy days",
+            "Boosts productivity"
+          ]
+        },
+        6: {
+          title: "Outdoor Coffee Experience",
+          mainImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuCaGUPrHe7QUqMZDbWI7sDPU51LhChtkEuR4JUJry7UKLIyCnT4xzJdMTqFvUPv_hcORBkXW6ugNE8a8oCaNcAD6fldhXq-fg2S-oCb_rYmV_8lRhOdzbxA9ZnmCsfJer1rCzMcimiOfVwp77tK_M5BHocohVcQOrMFBdA-tIDPgHiozcwyg59vy4xZTLdl33Lhvs45wr2c_YIzfBOk0ag0wd8l0GyyCgPA__t-YgtCSQ7smnKKzbhtE__irrVSuXGP_e_seOY6e0Q_",
+          description: "Lifestyle shot of KoMa coffee being enjoyed outdoors, highlighting the portability and convenience of our bottled coffee.",
+          fullDescription: "Take your coffee experience anywhere with our portable bottled coffee. Perfect for outdoor adventures, picnics, or simply enjoying in your backyard. Our bottles are designed to maintain the perfect temperature and freshness, so you can enjoy great coffee wherever life takes you.",
+          details: [
+            "Perfect for outdoor activities",
+            "Portable and convenient",
+            "Temperature-maintaining bottle",
+            "Freshness guaranteed",
+            "Adventure-ready"
+          ]
+        }
+      };
+
+      // Fungsi untuk mendapatkan ID produk dari URL
+      function getProductId() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const id = urlParams.get('id') || '1';
+        return parseInt(id);
+      }
+
+      // Fungsi untuk menampilkan detail produk
+      function displayProductDetail() {
+        const productId = getProductId();
+        const product = productDetails[productId];
+        const container = document.getElementById('product-detail-container');
+        
+        if (!product) {
+          container.innerHTML = `
+            <div class="text-center py-12">
+              <h2 class="text-2xl font-bold text-red-500 mb-4">Product Not Found</h2>
+              <a href="index.html#gallery" class="text-primary hover:underline">Return to Gallery</a>
+            </div>
+          `;
+          return;
+        }
+
+        // Buat HTML untuk detail produk
+        container.innerHTML = `
+          <div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+            <!-- Product Image -->
+            <div class="lg:w-1/2">
+              <div class="sticky top-8">
+                <div class="rounded-xl overflow-hidden shadow-lg mb-4">
+                  <img 
+                    src="${product.mainImage}"
+                    alt="${product.title}"
+                    class="w-full h-auto object-cover"
+                    loading="lazy">
+                </div>
+                <p class="text-sm text-[#8E8E8E] dark:text-[#D6BBAA] italic">
+                  ${product.description}
+                </p>
+              </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="lg:w-1/2">
+              <div class="flex flex-col gap-6">
+                <!-- Product Title -->
+                <div>
+                  <h1 class="text-3xl lg:text-4xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-2">
+                    ${product.title}
+                  </h1>
+                  <div class="flex items-center gap-2 mb-4">
+                    <span class="text-sm text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      Gallery Item ${productId} of 6
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Full Description -->
+                <div class="border-t border-b border-[#F5F0E6] dark:border-[#4A2C2A] py-4">
+                  <h3 class="text-lg font-semibold mb-3">About This Coffee Moment</h3>
+                  <p class="text-[#8E8E8E] dark:text-[#D6BBAA] leading-relaxed">
+                    ${product.fullDescription}
+                  </p>
+                </div>
+
+                <!-- Product Details -->
+                <div>
+                  <h3 class="text-lg font-semibold mb-3">Highlights</h3>
+                  <ul class="space-y-2">
+                    ${product.details.map(detail => `
+                      <li class="flex items-start gap-3 text-[#8E8E8E] dark:text-[#D6BBAA]">
+                        <span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+                        <span>${detail}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+
+                <!-- Gallery Navigation -->
+                <div class="mt-8 pt-6 border-t border-[#F5F0E6] dark:border-[#4A2C2A]">
+                  <div class="flex justify-between items-center">
+                    ${productId > 1 ? `
+                      <a 
+                        href="product-detail.html?id=${productId - 1}"
+                        class="inline-flex items-center gap-2 text-[#4A2C2A] dark:text-[#F5F0E6] hover:text-primary dark:hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">arrow_back</span>
+                        <span>Previous</span>
+                      </a>
+                    ` : '<div></div>'}
+                    
+                    ${productId < 6 ? `
+                      <a 
+                        href="product-detail.html?id=${productId + 1}"
+                        class="inline-flex items-center gap-2 text-[#4A2C2A] dark:text-[#F5F0E6] hover:text-primary dark:hover:text-primary transition-colors">
+                        <span>Next</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                      </a>
+                    ` : '<div></div>'}
+                  </div>
+                </div>
+
+                <!-- Back to Products Button -->
+                <div class="mt-6">
+                  <a 
+                    href="index.html#products"
+                    class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-primary/20 dark:bg-primary/30 text-[#4A2C2A] dark:text-white font-medium rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-all">
+                    <span class="material-symbols-outlined">local_cafe</span>
+                    <span>View All Our Products</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        `;
+      }
+
+      // Jalankan saat halaman dimuat
+      document.addEventListener('DOMContentLoaded', displayProductDetail);
+    </script>
+  </body>
+</html>

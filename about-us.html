@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us - KoMa Coffee</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+      rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"/>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec7f13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display text-[#4A2C2A] dark:text-[#F5F0E6]">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+      <div class="layout-container flex h-full grow flex-col">
+        <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <!-- Header -->
+            <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#F5F0E6] dark:border-[#4A2C2A] px-4 sm:px-10 py-3">
+              <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                <a href="index.html" class="flex items-center gap-4">
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg" >
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+                    KoMa Coffee
+                  </h2>
+                </a>
+              </div>
+              <div class="hidden md:flex flex-1 justify-end gap-8">
+                <div class="flex items-center gap-9">
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#products">
+                    Products
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#gallery">
+                    Gallery
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#story">
+                    Our Story
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#values">
+                    Our Values
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="index.html#testimonials">
+                    Testimonials
+                  </a>
+                </div>
+              </div>
+            </header>
+
+            <!-- Main Content -->
+            <main class="py-8">
+              <!-- Hero Section -->
+              <section class="px-4 mb-16">
+                <div class="text-center max-w-3xl mx-auto">
+                  <h1 class="text-4xl md:text-5xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-6">
+                    Our Coffee Journey
+                  </h1>
+                  <p class="text-lg text-[#8E8E8E] dark:text-[#D6BBAA]">
+                    From humble beginnings to your favorite bottled coffee, discover the story behind KoMa Coffee and our commitment to quality Indonesian coffee.
+                  </p>
+                </div>
+              </section>
+
+              <!-- Story Section -->
+              <section class="px-4 mb-16" id="story">
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                  <div class="w-full md:w-1/2">
+                    <img
+                      alt="Founders of KoMa Coffee working on their first coffee batch in a small kitchen"
+                      class="w-full h-auto object-cover rounded-xl shadow-lg"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdx8V4UA8WgAbJY4pmfHsVsT04m0BRRDBfUyBR-C4B6yScIXnTW-DI3jynTtfrXv1Wwwtc2BVJcOl7JFmMFhaHQcEltSszyZgQJaPJz7t0ZKKrSfPeGWtZ14RDudWtspsl4Pp_0rUVTmiiZkD5MDvhmRNbUZ5mn5C4ANERN3P3ZTQgJTFZwI8MCte2DlKFvwIEXh4EINQdxZx7NHlb33CueoXML5QQZ1LqABiDI4bkdAVtPNhuB7kit7hQqCLYsXa4fOwiapxyI0_1"
+                    />
+                  </div>
+                  <div class="w-full md:w-1/2 flex flex-col gap-4">
+                    <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]">
+                      From Our Beans to Your Bottle
+                    </h2>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-base">
+                      KoMa Coffee began in 2018 when two coffee enthusiasts, Koko and Maya, decided to share their passion for authentic Indonesian coffee with the world. Starting from a small home kitchen in Bandung, they experimented with different beans and brewing techniques to create the perfect bottled coffee.
+                    </p>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-base">
+                      What started as a weekend project quickly grew into a mission: to make high-quality Indonesian coffee accessible to everyone, anytime, anywhere. Today, we continue to honor our roots by carefully selecting local beans and brewing them with the same dedication and passion that started it all.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Mission & Vision -->
+              <section class="px-4 mb-16">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <div class="p-8 rounded-xl bg-[#F5F0E6] dark:bg-[#2e2116]">
+                    <div class="flex items-center gap-3 mb-4">
+                      <span class="material-symbols-outlined text-primary text-3xl">target</span>
+                      <h3 class="text-2xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]">Our Mission</h3>
+                    </div>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      To deliver the authentic taste of Indonesian coffee in a convenient format that fits modern lifestyles. We're committed to quality, sustainability, and supporting local coffee farmers across the archipelago.
+                    </p>
+                  </div>
+                  
+                  <div class="p-8 rounded-xl bg-[#F5F0E6] dark:bg-[#2e2116]">
+                    <div class="flex items-center gap-3 mb-4">
+                      <span class="material-symbols-outlined text-primary text-3xl">visibility</span>
+                      <h3 class="text-2xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]">Our Vision</h3>
+                    </div>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      To become Indonesia's most beloved bottled coffee brand, recognized globally for our quality and commitment to preserving traditional coffee culture while innovating for the future.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Values Section -->
+              <section class="px-4 mb-16" id="values">
+                <div class="text-center mb-12">
+                  <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-4">
+                    What We Stand For
+                  </h2>
+                  <p class="text-[#8E8E8E] dark:text-[#D6BBAA] max-w-2xl mx-auto">
+                    Our values guide everything we do, from bean selection to bottle design
+                  </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  <div class="text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/20 dark:bg-primary/30 flex items-center justify-center">
+                      <span class="material-symbols-outlined text-primary text-3xl">emoji_nature</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3">Quality Beans</h4>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      We source only the finest Indonesian coffee beans, working directly with farmers to ensure fair trade and sustainable practices.
+                    </p>
+                  </div>
+                  
+                  <div class="text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/20 dark:bg-primary/30 flex items-center justify-center">
+                      <span class="material-symbols-outlined text-primary text-3xl">science</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3">Craftsmanship</h4>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      Each batch is carefully brewed using traditional methods combined with modern techniques to achieve the perfect balance of flavor.
+                    </p>
+                  </div>
+                  
+                  <div class="text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/20 dark:bg-primary/30 flex items-center justify-center">
+                      <span class="material-symbols-outlined text-primary text-3xl">favorite</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3">Customer Love</h4>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      We listen to our customers and continuously improve our products based on their feedback. Your satisfaction is our success.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Process Section -->
+              <section class="px-4 mb-16">
+                <div class="text-center mb-12">
+                  <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-4">
+                    Our Coffee Process
+                  </h2>
+                  <p class="text-[#8E8E8E] dark:text-[#D6BBAA] max-w-2xl mx-auto">
+                    Every bottle goes through a meticulous process to ensure quality and freshness
+                  </p>
+                </div>
+                
+                <div class="relative">
+                  <!-- Timeline for desktop -->
+                  <div class="hidden md:flex justify-between items-center mb-8">
+                    <div class="text-center">
+                      <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">emoji_nature</span>
+                      </div>
+                      <h4 class="font-semibold">Bean Selection</h4>
+                    </div>
+                    <div class="flex-1 h-1 bg-primary mx-4"></div>
+                    <div class="text-center">
+                      <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">local_fire_department</span>
+                      </div>
+                      <h4 class="font-semibold">Roasting</h4>
+                    </div>
+                    <div class="flex-1 h-1 bg-primary mx-4"></div>
+                    <div class="text-center">
+                      <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">coffee_maker</span>
+                      </div>
+                      <h4 class="font-semibold">Brewing</h4>
+                    </div>
+                    <div class="flex-1 h-1 bg-primary mx-4"></div>
+                    <div class="text-center">
+                      <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">water_bottle</span>
+                      </div>
+                      <h4 class="font-semibold">Bottling</h4>
+                    </div>
+                  </div>
+                  
+                  <!-- Steps for mobile -->
+                  <div class="md:hidden space-y-8">
+                    <div class="flex items-start gap-4">
+                      <div class="w-12 h-12 shrink-0 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">emoji_nature</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold mb-2">Bean Selection</h4>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                          We personally visit coffee farms across Indonesia to select the best beans for each blend.
+                        </p>
+                      </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                      <div class="w-12 h-12 shrink-0 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">roasting</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold mb-2">Roasting</h4>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                          Each bean variety is roasted to perfection to bring out its unique flavor profile.
+                        </p>
+                      </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                      <div class="w-12 h-12 shrink-0 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">coffee_maker</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold mb-2">Brewing</h4>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                          We use precise temperature control and timing to extract the perfect flavor from every batch.
+                        </p>
+                      </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                      <div class="w-12 h-12 shrink-0 rounded-full bg-primary text-white flex items-center justify-center">
+                        <span class="material-symbols-outlined">water_bottle</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold mb-2">Bottling</h4>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                          Our sterile bottling process ensures freshness and quality in every bottle you receive.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Process description for desktop -->
+                  <div class="hidden md:grid grid-cols-4 gap-6">
+                    <div class="text-center p-4">
+                      <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                        We personally visit coffee farms across Indonesia to select the best beans for each blend.
+                      </p>
+                    </div>
+                    <div class="text-center p-4">
+                      <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                        Each bean variety is roasted to perfection to bring out its unique flavor profile.
+                      </p>
+                    </div>
+                    <div class="text-center p-4">
+                      <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                        We use precise temperature control and timing to extract the perfect flavor from every batch.
+                      </p>
+                    </div>
+                    <div class="text-center p-4">
+                      <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm">
+                        Our sterile bottling process ensures freshness and quality in every bottle you receive.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Team Section -->
+              <section class="px-4 mb-16">
+                <div class="text-center mb-12">
+                  <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-4">
+                    Meet Our Founders
+                  </h2>
+                  <p class="text-[#8E8E8E] dark:text-[#D6BBAA] max-w-2xl mx-auto">
+                    The passionate team behind KoMa Coffee
+                  </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                  <div class="text-center">
+                    <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden">
+                      <img 
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+                        alt="Koko - Co-founder"
+                        class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Koko</h3>
+                    <p class="text-primary font-medium mb-2">Co-founder & Coffee Master</p>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      With 15 years of experience in the coffee industry, Koko oversees our bean selection and roasting process. His expertise ensures every batch meets our high standards.
+                    </p>
+                  </div>
+                  
+                  <div class="text-center">
+                    <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden bg-[#F5F0E6] dark:bg-[#2e2116] flex items-center justify-center">
+                      <div class="relative w-full h-full flex items-center justify-center">
+                        <!-- Menggunakan gambar placeholder dari placeholder.com -->
+                        <img 
+                          src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80"
+                          alt="Maya - Co-founder"
+                          class="w-full h-full object-cover absolute inset-0"
+                          onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=&quot;material-symbols-outlined text-primary text-6xl&quot;>person</span>'">
+                        <span class="material-symbols-outlined text-primary text-6xl opacity-0">person</span>
+                      </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Maya</h3>
+                    <p class="text-primary font-medium mb-2">Co-founder & Operations Director</p>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA]">
+                      Maya manages our day-to-day operations and customer experience. Her attention to detail ensures that every aspect of KoMa Coffee exceeds expectations.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CTA Section -->
+              <section class="px-4">
+                <div class="text-center p-8 rounded-xl bg-[#D6BBAA]/20 dark:bg-primary/10">
+                  <h2 class="text-2xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6] mb-4">
+                    Ready to Taste Our Story?
+                  </h2>
+                  <p class="text-[#8E8E8E] dark:text-[#D6BBAA] max-w-2xl mx-auto mb-6">
+                    Experience the passion, craftsmanship, and quality that goes into every bottle of KoMa Coffee.
+                  </p>
+                  <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a
+                      href="index.html#products"
+                      class="inline-flex items-center justify-center px-6 py-3 bg-primary text-white font-medium rounded-lg hover:bg-opacity-90 transition-all">
+                      <span class="material-symbols-outlined mr-2">local_cafe</span>
+                      <span>View Our Products</span>
+                    </a>
+                    <a
+                      href="index.html#gallery"
+                      class="inline-flex items-center justify-center px-6 py-3 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white font-medium rounded-lg hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all">
+                      <span class="material-symbols-outlined mr-2">photo_library</span>
+                      <span>View Gallery</span>
+                    </a>
+                  </div>
+                </div>
+              </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="mt-16 border-t border-solid border-[#F5F0E6] dark:border-[#4A2C2A] py-8">
+              <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]">
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight">KoMa Coffee</h2>
+                </div>
+                <div class="flex gap-4 text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  <a
+                    aria-label="KoMa Coffee on Instagram"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://www.instagram.com/kopikoma"
+                    target="_blank">
+                    <svg
+                      class="feather feather-instagram"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <rect
+                        height="20"
+                        rx="5"
+                        ry="5"
+                        width="20"
+                        x="2"
+                        y="2">
+                      </rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a
+                    aria-label="KoMa Coffee on Facebook"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://facebook.com/komacoffee"
+                    target="_blank">
+                    <svg
+                      class="feather feather-facebook"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a
+                    aria-label="KoMa Coffee on Twitter"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://twitter.com/komacoffee"
+                    target="_blank">
+                    <svg
+                      class="feather feather-twitter"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                  </a>
+                </div>
+                <p class="text-sm text-center text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  © 2024 KoMa Coffee. All Rights Reserved.
+                </p>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simple JavaScript -->
+    <script>
+      // Smooth scrolling for anchor links
+      document.addEventListener('DOMContentLoaded', function() {
+        const anchorLinks = document.querySelectorAll('a[href^="#"]');
+        
+        anchorLinks.forEach(link => {
+          link.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+              e.preventDefault();
+              window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: 'smooth'
+              });
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

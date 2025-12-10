@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>KoMa Coffee Landing Page</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+      rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"/>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec7f13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display text-[#4A2C2A] dark:text-[#F5F0E6]">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+      <div class="layout-container flex h-full grow flex-col">
+        <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#F5F0E6] dark:border-[#4A2C2A] px-4 sm:px-10 py-3">
+              <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                <div class="size-6">
+                  <svg
+                    fill="currentColor"
+                    viewBox="0 0 48 48"
+                    xmlns="http://www.w3.org/2000/svg" >
+                    <path
+                      clip-rule="evenodd"
+                      d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                      fill-rule="evenodd">
+                    </path>
+                  </svg>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+                  KoMa Coffee
+                </h2>
+              </div>
+              <div class="hidden md:flex flex-1 justify-end gap-8">
+                <div class="flex items-center gap-9">
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#products">
+                    Products
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#gallery">
+                    Gallery
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#about">
+                    About
+                  </a>
+                  <a
+                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#testimonials">
+                    Testimonials
+                  </a>
+                </div>
+                <a
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                  href="https://example.com/order"
+                  target="_blank">
+                  <span class="truncate">Order Now</span>
+                </a>
+              </div>
+            </header>
+            <main class="flex flex-col gap-10 md:gap-16">
+              <div class="w-full @container pt-10">
+                <div class="@[480px]:p-4">
+                  <div
+                    class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-start justify-end px-4 pb-10 @[480px]:px-10"
+                    data-alt="A lifestyle shot of bottled coffee on a rustic wooden table, with soft morning light."
+                    style="
+                      background-image: linear-gradient(
+                          rgba(0, 0, 0, 0.1) 0%,
+                          rgba(0, 0, 0, 0.5) 100%
+                        ),
+                        url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxzXdg9bmSYUuwzMNL_Scl53Ed1iZWvICvy7MsMQhAjEz7xv_HRbtSR8IcYo84acIQbLrFuUY3A6QZu2rFlW4U9EMQxi6tauOg8_fvPJRDSnjN2P8YcPAuUg71ZShXajKhOZEuwxwpBz8xDU-G0nw5OJnsDtoLQDaLzPKM5GY7YsrXci0EBXg9QGk4zb5Hx-pmrKN387quKoTSb7VAkvLQqLrtLfBy7ZbCeb0T_3phuTMgi6bLRw2HE1_qRgfnrfoVHnGi3HOtV4Fe');">
+                    <div class="flex flex-col gap-2 text-left max-w-xl">
+                      <h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                        Freshly Brewed, Bottled For You.
+                      </h1>
+                      <h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                        Experience the rich and creamy taste of our signature
+                        Kopi Susu Botolan, made from the finest local beans.
+                        Perfect for your daily boost, wherever you are.
+                      </h2>
+                    </div>
+                    <a
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                      href="https://example.com/order"
+                      target="_blank" >
+                      <span class="truncate">Order Now</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product -->
+              <section class="flex flex-col gap-4" id="products">
+                <h2 class="text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                  Our Signature Blends
+                </h2>
+                <div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pb-4">
+                  <div class="flex items-stretch p-4 gap-4">
+                    <!-- Kopi Susu Gula Aren -->
+                    <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                      <div
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        data-alt="A bottle of Kopi Susu Gula Aren with a dark brown label."
+                        style="
+                          background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTJLKc6uPD82oysVCOB1Ac_CVi-a6BkVstxl6tTI41nrGLD2tY7lZ3Ojr87nonALzMthTqQAyS1f5jfOFMPUlTdau59q7EiENCrbl0NXAuBK26-J38N7uz7fc1WocVxSxyr3j-okWu56uRwNJQdiWLFeA1wVyNEdfMOffzchAJFaZouYy4Tv4I0PV8DI8m7J9mpyod9Xa0fOcgL8RgXSd4uPD6V1fmed2dhgMw5EYVKQHmByZuAOKatoCCFWjlYdgilQhi1VT0xAfM');">
+                      </div>
+                      <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                        <div>
+                          <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                            Kopi Susu Gula Aren
+                          </p>
+                          <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal">
+                            The perfect blend of bold espresso, creamy milk, and
+                            authentic palm sugar.
+                          </p>
+                        </div>
+                        <a
+                          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                          href="https://example.com/order/gula-aren"
+                          target="_blank">
+                          <span class="truncate">Order Now</span>
+                        </a>
+                      </div>
+                    </div>
+                    <!-- Classic Kopi Susu -->
+                    <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                      <div
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        data-alt="A bottle of Classic Kopi Susu with a minimalist white label."
+                        style="
+                          background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANtPszHa3x2GZBDMHdNDWkVCYasuUl-PrOUXbx6X3wK1PapxA8fnhejr9F7Rmqgq31fsMi3yHTtKf1kpP_guXfiw8HaZKhUgZPJ1P7p5jBCPX5w0uSnuv6IOMAZKoECiDhuxKOJ3BZQ-6aByhBzvDoeeBIt6W4RqyR5_hRDaAI5MIxCZdDHhAy4lMJmlQ5iNpNUZZwp1FXePcX1ahuJijF1TpPLwwnDLu7Dcvb8k81oRZ-MNc7Jc9TKGrd_Yb8xigy2di7ZwmsJ2Bi');" >
+                      </div>
+                      <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                        <div>
+                          <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                            Classic Kopi Susu
+                          </p>
+                          <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal">
+                            Our original recipe, a timeless classic for true
+                            coffee lovers.
+                          </p>
+                        </div>
+                        <a
+                          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                          href="https://example.com/order/classic"
+                          target="_blank">
+                          <span class="truncate">Order Now</span>
+                        </a>
+                      </div>
+                    </div>
+                    <!-- Hazelnut Latte -->
+                    <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                      <div
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        data-alt="A bottle of Hazelnut Latte with an illustration of hazelnuts on the label."
+                        style="
+                          background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhyeYvd65qbYuwIGVSkNHBGOZHe-O--_P92lSv5ymsVZcE7yBkPv6pQzGEIoDDN3Bs2MxsYFgegq_oI7A-m-wdiDWxjYUWoz2rcVF6lfrET5iPYucsxI9cgsAodGTdW723uMe_9cnwHauESApQuBx1ZjvIcHjCdrEikNrJqKBWKj1lfSRdRaXpP82fIzz_RhO48GYNbGJYPWSxf7a-yyhCiKdkwCHvVqjeEhMEowFRdYbceHzZWKtra1j5kjb1T18sqBclYG1VwRts');">
+                      </div>
+                      <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                        <div>
+                          <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                            Hazelnut Latte
+                          </p>
+                          <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal">
+                            A nutty and smooth delight, combining rich espresso
+                            with sweet hazelnut.
+                          </p>
+                        </div>
+                        <a
+                          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                          href="https://shopee.co.id/Latte-Kopi-Susu-1L-(Aren-Butterscotch-Caramel-Vanila)-Khusus-Instant-i.281629950.42201967094?extraParams=%7B%22display_model_id%22%3A300716523249%2C%22model_selection_logic%22%3A3%7D&sp_atk=1a81735c-21c5-4d55-8de1-2cf9dab82685&xptdk=1a81735c-21c5-4d55-8de1-2cf9dab82685"
+                          target="_blank">
+                          <span class="truncate">Order Now</span>
+                        </a>
+                      </div>
+                    </div>
+                    <!-- Caramel Macchiato -->
+                    <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                      <div
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        data-alt="A bottle of Caramel Macchiato with caramel drizzle shown on the label."
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsIdmFzi485pojH_8FmCAm1hDvRkQZkoIo5oZY0P4rEFoUUUmCbMztatYL-Kfb-MQWvZw2XCxMYsqMxG3x_0ipmnH66AEAJoVL7xELei2NfCyYDX6HS9frcmUDXXG0JNHnKJX-VjUOQCwAOjd4KQoGl8Cwo-9EPKwrnrtMYszdb5jT3IXDTfa42IRMnR9_5SFwFhopKBb6Zk2zYRNfCT_X2MfbonIHOZGXPH7eB7uwmaSkikKzY7SxmvzDG7iZ25D_-vfFKAWAgZPO');">
+                      </div>
+                      <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4" >
+                        <div>
+                          <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                            Caramel Macchiato
+                          </p>
+                          <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal">
+                            Indulge in the sweet and buttery notes of our
+                            caramel-infused coffee.
+                          </p>
+                        </div>
+                        <a
+                          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                          href="https://example.com/order/caramel"
+                          target="_blank">
+                          <span class="truncate">Order Now</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Gallery -->
+              <section class="px-4 py-10" id="gallery">
+                <div class="flex flex-col gap-4">
+                  <h2 class="text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em]">
+                    Our Coffee Moments
+                  </h2>
+                  <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=1">
+                      <img
+                        alt="Close-up of a Kopi Susu bottle with condensation."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuANYpL2cXQ3uASI_oUetGF_cA3LTEfbhFFmr9oWCxt6Mx8HczQPScIwIfO5ktYYEBFwIhkuF3EKXPrD6dzo7ONLuGVn9A-AxjHD6YDEE-JP-FxsfmNaxABBCZkZWQ9fZFvk8iFQhlnX0BAglH9yMXtboAq531JV5Flmhz5s4975xYHxuDgWVbHUAkzwY1hrvLTIGb7oTUe0iv_DAk96b3DgdFDYx4RGro3z-elXU9rYm2IZTR4Pi4BrHUVYp4xAuJARuVL0UtrArQkE"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=2">
+                      <img
+                        alt="Two bottles of Kopi Susu on a cafe table."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-E_pL6s5U3pyNA3-uKWnfiNaoAc13m9TsBylXNU2ujj4c_2gqrSCiyeROPKBQYYTyk9sT0GNEmQfvbzrjxUNlnNA3N3Z78boqfgVUKWqjvouD5x1rH2pPtCadRZjD-UBhbZ8FZ02m4Vey8ovC5tYLZXXm1cQVEMtsQKhVpFH2AMNKbg8HXlQEs71xPd-8WI7qnUbEZ6sLTx--e-dnVH-zEvKYbFixjP3RJBKMRy70v90I-sR09c2M-JqlcURKfk10vT5U3e5WmLFF"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=3">
+                      <img
+                        alt="A person holding a KoMa Coffee bottle."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJOuIMYZzYIuk8VfH_UYA6Ecu_XlJCNri-Nk0ucBx_EnWG1K5lyXpAgkENdPH-rxxlHFm2dgi6OFA4ITy0nJf0Sv38inuQFIIjjGG5r63DCOnVCLmplPTPjyuNr1QRiynOiQEkmZFIpSuJp1ztSduBYQ4S-zSrKYQsfnefI6ZeYdb9rzkl3U3iqb6BQ2UgBbtRvIiSCCgVddhD0-_B1ubchliKMze2_iQZVQ8C45eEta8SMOjBe42ddp0TRK8MOlo-DksfUDnvBu4k"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=4">
+                      <img
+                        alt="Arrangement of different KoMa Coffee flavors."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP6vNG6t0owSz95CeWnviNEXSreGU24O1lY3qBQ5HrTWJKPQrR1QOc6sjeR00pYnosHHAZc5VF6ANpPYqBXQ2LCBHDazeizuworaASb35ces_SwKXOlzPRX1YIVptQl9GkGWo2sI0cF6NTBgHUi0r3YOmk9RItJ6TCAlSZcmTAdi2hz_CVUIzM1nqNHmJDH4guueQntHgjRRAIGRnJ4V4xa2CPeo_HGXKcdK-mGgrPNVNqZ3p-phMPnNndbU_UOxPy_L0DOcXk_NiO"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=5"
+                    >
+                      <img
+                        alt="Kopi Susu bottle next to a laptop."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6apRCXijZBRZWTTZMiqqK3pIFZSLKmtVYjsqXpMPgHAD_tlZlujzO-aqS8mUn-1sIIwwZr1FCTf7XgzTfUEq-5WaUlpm9NASJX7eUMcg6vh0etDL-_RR9Fx5PFJTpoWycF27_h-RKESLNP_vB8-B2e9SBk2VJUB4mXt3D6yelGdHZ7DWbYl7GiJQe_fktlkjbcvrB_m4XDbgg4aP1PO5H5R2ER43d-9x0x3WiIF08txb_N5Zsj2ql2ai3a38HxsPsr9M0tYdmmZ40"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                    <a
+                      class="group relative overflow-hidden rounded-xl"
+                      href="product-detail.html?id=6">
+                      <img
+                        alt="Lifestyle shot of KoMa coffee outdoors."
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaGUPrHe7QUqMZDbWI7sDPU51LhChtkEuR4JUJry7UKLIyCnT4xzJdMTqFvUPv_hcORBkXW6ugNE8a8oCaNcAD6fldhXq-fg2S-oCb_rYmV_8lRhOdzbxA9ZnmCsfJer1rCzMcimiOfVwp77tK_M5BHocohVcQOrMFBdA-tIDPgHiozcwyg59vy4xZTLdl33Lhvs45wr2c_YIzfBOk0ag0wd8l0GyyCgPA__t-YgtCSQ7smnKKzbhtE__irrVSuXGP_e_seOY6e0Q_"
+                      />
+                      <div class="absolute inset-0 bg-black/20"></div>
+                    </a>
+                  </div>
+                </div>
+              </section>
+
+              <!-- About -->
+              <section class="px-4 py-10" id="about">
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                  <div class="w-full md:w-1/2">
+                    <img
+                      alt="A barista carefully pouring milk into a coffee cup, representing the craft behind KoMa coffee."
+                      class="w-full h-auto object-cover rounded-xl"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdx8V4UA8WgAbJY4pmfHsVsT04m0BRRDBfUyBR-C4B6yScIXnTW-DI3jynTtfrXv1Wwwtc2BVJcOl7JFmMFhaHQcEltSszyZgQJaPJz7t0ZKKrSfPeGWtZ14RDudWtspsl4Pp_0rUVTmiiZkD5MDvhmRNbUZ5mn5C4ANERN3P3ZTQgJTFZwI8MCte2DlKFvwIEXh4EINQdxZx7NHlb33CueoXML5QQZ1LqABiDI4bkdAVtPNhuB7kit7hQqCLYsXa4fOwiapxyI0_1"
+                    />
+                  </div>
+                  <div class="w-full md:w-1/2 flex flex-col gap-4">
+                    <h1 class="text-[#4A2C2A] dark:text-[#F5F0E6] tracking-tight text-[32px] font-bold leading-tight max-w-[720px]">
+                      From Our Beans to Your Bottle
+                    </h1>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-base font-normal leading-normal max-w-[720px]">
+                      KoMa Coffee started from a simple passion: to share the
+                      authentic taste of Indonesian coffee. We carefully select
+                      local beans and brew them with dedication to deliver
+                      quality and freshness in every bottle.
+                    </p>
+                    <a
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 md:h-12 md:px-5 bg-primary/20 dark:bg-primary/30 text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] md:text-base w-fit hover:bg-opacity-30 dark:hover:bg-opacity-40 transition-all"
+                      href="/about-us"
+                    >
+                      <span class="truncate">Learn Our Story</span>
+                    </a>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Testimonials -->
+              <section
+                class="flex flex-col gap-4 px-4 py-10 bg-[#D6BBAA]/20 dark:bg-primary/10 rounded-xl"
+                id="testimonials">
+                <h2 class="text-center text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">
+                  What Our Customers Say
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                    <div class="flex items-center text-primary">
+                      <span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span>
+                    </div>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm italic">
+                      "The Kopi Susu Gula Aren is the best I've ever had! It's
+                      my daily go-to for a quick energy boost. Perfectly
+                      balanced and not too sweet."
+                    </p>
+                    <p class="font-bold text-[#4A2C2A] dark:text-white">
+                      - Sarah K.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                    <div class="flex items-center text-primary">
+                      <span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span>
+                    </div>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm italic">
+                      "Convenient and delicious. I love that I can stock up on
+                      high-quality coffee for the week. The classic flavor is
+                      just so smooth."
+                    </p>
+                    <p class="font-bold text-[#4A2C2A] dark:text-white">
+                      - Budi P.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                    <div class="flex items-center text-primary">
+                      <span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star</span
+                      ><span class="material-symbols-outlined">star_half</span>
+                    </div>
+                    <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm italic">
+                      "KoMa Coffee never disappoints. The delivery is always
+                      fast, and the coffee is consistently fresh and flavorful.
+                      Highly recommended!"
+                    </p>
+                    <p class="font-bold text-[#4A2C2A] dark:text-white">
+                      - Amanda L.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Call to Action -->
+              <section class="text-center px-4 py-16">
+                <div class="flex flex-col items-center gap-4">
+                  <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                    Ready for a Better Coffee Break?
+                  </h2>
+                  <p class="max-w-2xl text-[#8E8E8E] dark:text-[#D6BBAA]">
+                    Get your favorite Kopi Susu Botolan delivered straight to
+                    your door. Freshness and quality guaranteed in every sip.
+                  </p>
+                  <a
+                    class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                    href="https://example.com/order"
+                    target="_blank">
+                    <span class="truncate">Order Yours Today</span>
+                  </a>
+                </div>
+              </section>
+            </main>
+
+            <footer class="mt-16 border-t border-solid border-[#F5F0E6] dark:border-[#4A2C2A] py-8">
+              <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <!-- Logo -->
+                <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]">
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight">KoMa Coffee</h2>
+                </div>
+                <!-- Socials & Copyright -->
+                <div class="flex gap-4 text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  <!-- Instagram -->
+                  <a
+                    aria-label="KoMa Coffee on Instagram"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://www.instagram.com/kopikoma"
+                    target="_blank">
+                    <svg
+                      class="feather feather-instagram"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <rect
+                        height="20"
+                        rx="5"
+                        ry="5"
+                        width="20"
+                        x="2"
+                        y="2">
+                      </rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <!-- Facebook -->
+                  <a
+                    aria-label="KoMa Coffee on Facebook"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://facebook.com/komacoffee"
+                    target="_blank">
+                    <svg
+                      class="feather feather-facebook"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <!-- Twitter -->
+                  <a
+                    aria-label="KoMa Coffee on Twitter"
+                    class="hover:text-primary dark:hover:text-primary transition-colors"
+                    href="https://twitter.com/komacoffee"
+                    target="_blank">
+                    <svg
+                      class="feather feather-twitter"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                  </a>
+                </div>
+                <p class="text-sm text-center text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  © 2024 KoMa Coffee. All Rights Reserved.
+                </p>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
