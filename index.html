@@ -41,6 +41,18 @@
       .material-symbols-outlined {
         font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
       }
+      
+      /* Smooth transition for mobile menu */
+      .mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+      }
+      
+      .mobile-menu.open {
+        max-height: 300px;
+        transition: max-height 0.3s ease-in;
+      }
     </style>
   </head>
   <body class="bg-background-light dark:bg-background-dark font-display text-[#4A2C2A] dark:text-[#F5F0E6]">
@@ -48,60 +60,117 @@
       <div class="layout-container flex h-full grow flex-col">
         <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
           <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
-            <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#F5F0E6] dark:border-[#4A2C2A] px-4 sm:px-10 py-3">
-              <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]" >
-                <div class="size-6">
-                  <svg
-                    fill="currentColor"
-                    viewBox="0 0 48 48"
-                    xmlns="http://www.w3.org/2000/svg" >
-                    <path
-                      clip-rule="evenodd"
-                      d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
-                      fill-rule="evenodd">
-                    </path>
-                  </svg>
+            <!-- Header dengan Mobile Navigation -->
+            <header class="flex flex-col items-center justify-between whitespace-nowrap border-b border-solid border-[#F5F0E6] dark:border-[#4A2C2A] px-4 sm:px-10 py-3">
+              <div class="flex items-center justify-between w-full">
+                <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                  <div class="size-6">
+                    <svg
+                      fill="currentColor"
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg" >
+                      <path
+                        clip-rule="evenodd"
+                        d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd">
+                      </path>
+                    </svg>
+                  </div>
+                  <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+                    KoMa Coffee
+                  </h2>
                 </div>
-                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
-                  KoMa Coffee
-                </h2>
-              </div>
-              <div class="hidden md:flex flex-1 justify-end gap-8">
-                <div class="flex items-center gap-9">
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex flex-1 justify-end gap-8">
+                  <div class="flex items-center gap-9">
+                    <a
+                      class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                      href="#products">
+                      Products
+                    </a>
+                    <a
+                      class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                      href="#gallery">
+                      Gallery
+                    </a>
+                    <a
+                      class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                      href="#about">
+                      About
+                    </a>
+                    <a
+                      class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
+                      href="#testimonials">
+                      Testimonials
+                    </a>
+                  </div>
                   <a
-                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
-                    href="#products">
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                    href="https://example.com/order"
+                    target="_blank">
+                    <span class="truncate">Order Now</span>
+                  </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button 
+                  id="mobile-menu-button"
+                  class="md:hidden flex items-center justify-center w-10 h-10 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+                  aria-label="Toggle menu"
+                  onclick="toggleMobileMenu()">
+                  <span class="material-symbols-outlined text-2xl">
+                    menu
+                  </span>
+                </button>
+              </div>
+              
+              <!-- Mobile Navigation Menu -->
+              <div 
+                id="mobile-menu"
+                class="mobile-menu w-full md:hidden mt-4 bg-white dark:bg-[#2e2116] rounded-lg shadow-lg">
+                <div class="flex flex-col py-2">
+                  <a
+                    class="px-6 py-3 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors border-b border-gray-100 dark:border-gray-700"
+                    href="#products"
+                    onclick="closeMobileMenu()">
                     Products
                   </a>
                   <a
-                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
-                    href="#gallery">
+                    class="px-6 py-3 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors border-b border-gray-100 dark:border-gray-700"
+                    href="#gallery"
+                    onclick="closeMobileMenu()">
                     Gallery
                   </a>
                   <a
-                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
-                    href="#about">
+                    class="px-6 py-3 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors border-b border-gray-100 dark:border-gray-700"
+                    href="#about"
+                    onclick="closeMobileMenu()">
                     About
                   </a>
                   <a
-                    class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors"
-                    href="#testimonials">
+                    class="px-6 py-3 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors border-b border-gray-100 dark:border-gray-700"
+                    href="#testimonials"
+                    onclick="closeMobileMenu()">
                     Testimonials
                   </a>
+                  <a
+                    class="px-6 py-3 text-sm font-bold leading-normal bg-primary text-white text-center rounded mx-4 my-3 hover:bg-opacity-90 transition-all"
+                    href="https://example.com/order"
+                    target="_blank"
+                    onclick="closeMobileMenu()">
+                    Order Now
+                  </a>
                 </div>
-                <a
-                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
-                  href="https://example.com/order"
-                  target="_blank">
-                  <span class="truncate">Order Now</span>
-                </a>
               </div>
             </header>
+            
             <main class="flex flex-col gap-10 md:gap-16">
-              <div class="w-full @container pt-10">
+              <!-- Hero Section -->
+              <div class="w-full @container pt-8 md:pt-10">
                 <div class="@[480px]:p-4">
                   <div
-                    class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-start justify-end px-4 pb-10 @[480px]:px-10"
+                    class="flex min-h-[400px] md:min-h-[480px] flex-col gap-4 md:gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-start justify-end px-4 pb-8 md:pb-10 @[480px]:px-10"
                     data-alt="A lifestyle shot of bottled coffee on a rustic wooden table, with soft morning light."
                     style="
                       background-image: linear-gradient(
@@ -110,17 +179,17 @@
                         ),
                         url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxzXdg9bmSYUuwzMNL_Scl53Ed1iZWvICvy7MsMQhAjEz7xv_HRbtSR8IcYo84acIQbLrFuUY3A6QZu2rFlW4U9EMQxi6tauOg8_fvPJRDSnjN2P8YcPAuUg71ZShXajKhOZEuwxwpBz8xDU-G0nw5OJnsDtoLQDaLzPKM5GY7YsrXci0EBXg9QGk4zb5Hx-pmrKN387quKoTSb7VAkvLQqLrtLfBy7ZbCeb0T_3phuTMgi6bLRw2HE1_qRgfnrfoVHnGi3HOtV4Fe');">
                     <div class="flex flex-col gap-2 text-left max-w-xl">
-                      <h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                      <h1 class="text-white text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em]">
                         Freshly Brewed, Bottled For You.
                       </h1>
-                      <h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                      <h2 class="text-white text-sm md:text-base font-normal leading-normal mt-2">
                         Experience the rich and creamy taste of our signature
                         Kopi Susu Botolan, made from the finest local beans.
                         Perfect for your daily boost, wherever you are.
                       </h2>
                     </div>
                     <a
-                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                      class="flex w-full md:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 mt-4 md:mt-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
                       href="https://example.com/order"
                       target="_blank" >
                       <span class="truncate">Order Now</span>
@@ -129,17 +198,125 @@
                 </div>
               </div>
 
-              <!-- Product -->
-              <section class="flex flex-col gap-4" id="products">
-                <h2 class="text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+              <!-- Product Section - Mobile: Grid Vertikal, Desktop: Horizontal Scroll -->
+              <section class="flex flex-col gap-4 px-4" id="products">
+                <h2 class="text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">
                   Our Signature Blends
                 </h2>
-                <div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pb-4">
+                <!-- Mobile: Grid Vertikal -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:hidden gap-4">
+                  <!-- Kopi Susu Gula Aren -->
+                  <div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
+                      data-alt="A bottle of Kopi Susu Gula Aren with a dark brown label."
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTJLKc6uPD82oysVCOB1Ac_CVi-a6BkVstxl6tTI41nrGLD2tY7lZ3Ojr87nonALzMthTqQAyS1f5jfOFMPUlTdau59q7EiENCrbl0NXAuBK26-J38N7uz7fc1WocVxSxyr3j-okWu56uRwNJQdiWLFeA1wVyNEdfMOffzchAJFaZouYy4Tv4I0PV8DI8m7J9mpyod9Xa0fOcgL8RgXSd4uPD6V1fmed2dhgMw5EYVKQHmByZuAOKatoCCFWjlYdgilQhi1VT0xAfM');">
+                    </div>
+                    <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                      <div>
+                        <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                          Kopi Susu Gula Aren
+                        </p>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal mt-1">
+                          The perfect blend of bold espresso, creamy milk, and
+                          authentic palm sugar.
+                        </p>
+                      </div>
+                      <a
+                        class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                        href="https://example.com/order/gula-aren"
+                        target="_blank">
+                        <span class="truncate">Order Now</span>
+                      </a>
+                    </div>
+                  </div>
+                  <!-- Classic Kopi Susu -->
+                  <div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
+                      data-alt="A bottle of Classic Kopi Susu with a minimalist white label."
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANtPszHa3x2GZBDMHdNDWkVCYasuUl-PrOUXbx6X3wK1PapxA8fnhejr9F7Rmqgq31fsMi3yHTtKf1kpP_guXfiw8HaZKhUgZPJ1P7p5jBCPX5w0uSnuv6IOMAZKoECiDhuxKOJ3BZQ-6aByhBzvDoeeBIt6W4RqyR5_hRDaAI5MIxCZdDHhAy4lMJmlQ5iNpNUZZwp1FXePcX1ahuJijF1TpPLwwnDLu7Dcvb8k81oRZ-MNc7Jc9TKGrd_Yb8xigy2di7ZwmsJ2Bi');" >
+                    </div>
+                    <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                      <div>
+                        <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                          Classic Kopi Susu
+                        </p>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal mt-1">
+                          Our original recipe, a timeless classic for true
+                          coffee lovers.
+                        </p>
+                      </div>
+                      <a
+                        class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                        href="https://example.com/order/classic"
+                        target="_blank">
+                        <span class="truncate">Order Now</span>
+                      </a>
+                    </div>
+                  </div>
+                  <!-- Hazelnut Latte -->
+                  <div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
+                      data-alt="A bottle of Hazelnut Latte with an illustration of hazelnuts on the label."
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhyeYvd65qbYuwIGVSkNHBGOZHe-O--_P92lSv5ymsVZcE7yBkPv6pQzGEIoDDN3Bs2MxsYFgegq_oI7A-m-wdiDWxjYUWoz2rcVF6lfrET5iPYucsxI9cgsAodGTdW723uMe_9cnwHauESApQuBx1ZjvIcHjCdrEikNrJqKBWKj1lfSRdRaXpP82fIzz_RhO48GYNbGJYPWSxf7a-yyhCiKdkwCHvVqjeEhMEowFRdYbceHzZWKtra1j5kjb1T18sqBclYG1VwRts');">
+                    </div>
+                    <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                      <div>
+                        <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                          Hazelnut Latte
+                        </p>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal mt-1">
+                          A nutty and smooth delight, combining rich espresso
+                          with sweet hazelnut.
+                        </p>
+                      </div>
+                      <a
+                        class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                        href="https://shopee.co.id/Latte-Kopi-Susu-1L-(Aren-Butterscotch-Caramel-Vanila)-Khusus-Instant-i.281629950.42201967094?extraParams=%7B%22display_model_id%22%3A300716523249%2C%22model_selection_logic%22%3A3%7D&sp_atk=1a81735c-21c5-4d55-8de1-2cf9dab82685&xptdk=1a81735c-21c5-4d55-8de1-2cf9dab82685"
+                        target="_blank">
+                        <span class="truncate">Order Now</span>
+                      </a>
+                    </div>
+                  </div>
+                  <!-- Caramel Macchiato -->
+                  <div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
+                      data-alt="A bottle of Caramel Macchiato with caramel drizzle shown on the label."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsIdmFzi485pojH_8FmCAm1hDvRkQZkoIo5oZY0P4rEFoUUUmCbMztatYL-Kfb-MQWvZw2XCxMYsqMxG3x_0ipmnH66AEAJoVL7xELei2NfCyYDX6HS9frcmUDXXG0JNHnKJX-VjUOQCwAOjd4KQoGl8Cwo-9EPKwrnrtMYszdb5jT3IXDTfa42IRMnR9_5SFwFhopKBb6Zk2zYRNfCT_X2MfbonIHOZGXPH7eB7uwmaSkikKzY7SxmvzDG7iZ25D_-vfFKAWAgZPO');">
+                    </div>
+                    <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4" >
+                      <div>
+                        <p class="text-[#4A2C2A] dark:text-white text-base font-medium leading-normal">
+                          Caramel Macchiato
+                        </p>
+                        <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-sm font-normal leading-normal mt-1">
+                          Indulge in the sweet and buttery notes of our
+                          caramel-infused coffee.
+                        </p>
+                      </div>
+                      <a
+                        class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#F5F0E6] dark:bg-[#4A2C2A] text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-80 transition-all"
+                        href="https://example.com/order/caramel"
+                        target="_blank">
+                        <span class="truncate">Order Now</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Desktop: Horizontal Scroll -->
+                <div class="hidden lg:flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden pb-4">
                   <div class="flex items-stretch p-4 gap-4">
                     <!-- Kopi Susu Gula Aren -->
                     <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
                       <div
-                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
                         data-alt="A bottle of Kopi Susu Gula Aren with a dark brown label."
                         style="
                           background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTJLKc6uPD82oysVCOB1Ac_CVi-a6BkVstxl6tTI41nrGLD2tY7lZ3Ojr87nonALzMthTqQAyS1f5jfOFMPUlTdau59q7EiENCrbl0NXAuBK26-J38N7uz7fc1WocVxSxyr3j-okWu56uRwNJQdiWLFeA1wVyNEdfMOffzchAJFaZouYy4Tv4I0PV8DI8m7J9mpyod9Xa0fOcgL8RgXSd4uPD6V1fmed2dhgMw5EYVKQHmByZuAOKatoCCFWjlYdgilQhi1VT0xAfM');">
@@ -165,7 +342,7 @@
                     <!-- Classic Kopi Susu -->
                     <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
                       <div
-                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
                         data-alt="A bottle of Classic Kopi Susu with a minimalist white label."
                         style="
                           background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANtPszHa3x2GZBDMHdNDWkVCYasuUl-PrOUXbx6X3wK1PapxA8fnhejr9F7Rmqgq31fsMi3yHTtKf1kpP_guXfiw8HaZKhUgZPJ1P7p5jBCPX5w0uSnuv6IOMAZKoECiDhuxKOJ3BZQ-6aByhBzvDoeeBIt6W4RqyR5_hRDaAI5MIxCZdDHhAy4lMJmlQ5iNpNUZZwp1FXePcX1ahuJijF1TpPLwwnDLu7Dcvb8k81oRZ-MNc7Jc9TKGrd_Yb8xigy2di7ZwmsJ2Bi');" >
@@ -191,7 +368,7 @@
                     <!-- Hazelnut Latte -->
                     <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
                       <div
-                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
                         data-alt="A bottle of Hazelnut Latte with an illustration of hazelnuts on the label."
                         style="
                           background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhyeYvd65qbYuwIGVSkNHBGOZHe-O--_P92lSv5ymsVZcE7yBkPv6pQzGEIoDDN3Bs2MxsYFgegq_oI7A-m-wdiDWxjYUWoz2rcVF6lfrET5iPYucsxI9cgsAodGTdW723uMe_9cnwHauESApQuBx1ZjvIcHjCdrEikNrJqKBWKj1lfSRdRaXpP82fIzz_RhO48GYNbGJYPWSxf7a-yyhCiKdkwCHvVqjeEhMEowFRdYbceHzZWKtra1j5kjb1T18sqBclYG1VwRts');">
@@ -217,7 +394,7 @@
                     <!-- Caramel Macchiato -->
                     <div class="flex h-full w-60 shrink-0 flex-col gap-4 rounded-xl bg-white dark:bg-[#2e2116] shadow-sm">
                       <div
-                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col"
+                        class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl"
                         data-alt="A bottle of Caramel Macchiato with caramel drizzle shown on the label."
                         style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsIdmFzi485pojH_8FmCAm1hDvRkQZkoIo5oZY0P4rEFoUUUmCbMztatYL-Kfb-MQWvZw2XCxMYsqMxG3x_0ipmnH66AEAJoVL7xELei2NfCyYDX6HS9frcmUDXXG0JNHnKJX-VjUOQCwAOjd4KQoGl8Cwo-9EPKwrnrtMYszdb5jT3IXDTfa42IRMnR9_5SFwFhopKBb6Zk2zYRNfCT_X2MfbonIHOZGXPH7eB7uwmaSkikKzY7SxmvzDG7iZ25D_-vfFKAWAgZPO');">
                       </div>
@@ -249,9 +426,9 @@
                   <h2 class="text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em]">
                     Our Coffee Moments
                   </h2>
-                  <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                  <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=1">
                       <img
                         alt="Close-up of a Kopi Susu bottle with condensation."
@@ -261,7 +438,7 @@
                       <div class="absolute inset-0 bg-black/20"></div>
                     </a>
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=2">
                       <img
                         alt="Two bottles of Kopi Susu on a cafe table."
@@ -271,7 +448,7 @@
                       <div class="absolute inset-0 bg-black/20"></div>
                     </a>
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=3">
                       <img
                         alt="A person holding a KoMa Coffee bottle."
@@ -281,7 +458,7 @@
                       <div class="absolute inset-0 bg-black/20"></div>
                     </a>
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=4">
                       <img
                         alt="Arrangement of different KoMa Coffee flavors."
@@ -291,7 +468,7 @@
                       <div class="absolute inset-0 bg-black/20"></div>
                     </a>
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=5"
                     >
                       <img
@@ -302,7 +479,7 @@
                       <div class="absolute inset-0 bg-black/20"></div>
                     </a>
                     <a
-                      class="group relative overflow-hidden rounded-xl"
+                      class="group relative overflow-hidden rounded-lg md:rounded-xl"
                       href="product-detail.html?id=6">
                       <img
                         alt="Lifestyle shot of KoMa coffee outdoors."
@@ -317,16 +494,16 @@
 
               <!-- About -->
               <section class="px-4 py-10" id="about">
-                <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-10">
                   <div class="w-full md:w-1/2">
                     <img
                       alt="A barista carefully pouring milk into a coffee cup, representing the craft behind KoMa coffee."
-                      class="w-full h-auto object-cover rounded-xl"
+                      class="w-full h-auto object-cover rounded-lg md:rounded-xl"
                       src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdx8V4UA8WgAbJY4pmfHsVsT04m0BRRDBfUyBR-C4B6yScIXnTW-DI3jynTtfrXv1Wwwtc2BVJcOl7JFmMFhaHQcEltSszyZgQJaPJz7t0ZKKrSfPeGWtZ14RDudWtspsl4Pp_0rUVTmiiZkD5MDvhmRNbUZ5mn5C4ANERN3P3ZTQgJTFZwI8MCte2DlKFvwIEXh4EINQdxZx7NHlb33CueoXML5QQZ1LqABiDI4bkdAVtPNhuB7kit7hQqCLYsXa4fOwiapxyI0_1"
                     />
                   </div>
                   <div class="w-full md:w-1/2 flex flex-col gap-4">
-                    <h1 class="text-[#4A2C2A] dark:text-[#F5F0E6] tracking-tight text-[32px] font-bold leading-tight max-w-[720px]">
+                    <h1 class="text-[#4A2C2A] dark:text-[#F5F0E6] tracking-tight text-2xl md:text-[32px] font-bold leading-tight max-w-[720px]">
                       From Our Beans to Your Bottle
                     </h1>
                     <p class="text-[#8E8E8E] dark:text-[#D6BBAA] text-base font-normal leading-normal max-w-[720px]">
@@ -336,7 +513,7 @@
                       quality and freshness in every bottle.
                     </p>
                     <a
-                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 md:h-12 md:px-5 bg-primary/20 dark:bg-primary/30 text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] md:text-base w-fit hover:bg-opacity-30 dark:hover:bg-opacity-40 transition-all"
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 md:h-12 md:px-5 bg-primary/20 dark:bg-primary/30 text-[#4A2C2A] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] md:text-base w-full md:w-fit hover:bg-opacity-30 dark:hover:bg-opacity-40 transition-all"
                       href="/about-us"
                     >
                       <span class="truncate">Learn Our Story</span>
@@ -347,13 +524,13 @@
 
               <!-- Testimonials -->
               <section
-                class="flex flex-col gap-4 px-4 py-10 bg-[#D6BBAA]/20 dark:bg-primary/10 rounded-xl"
+                class="flex flex-col gap-4 px-4 py-10 bg-[#D6BBAA]/20 dark:bg-primary/10 rounded-lg md:rounded-xl"
                 id="testimonials">
                 <h2 class="text-center text-[#4A2C2A] dark:text-[#F5F0E6] text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">
                   What Our Customers Say
                 </h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                  <div class="flex flex-col gap-4 p-5 md:p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
                     <div class="flex items-center text-primary">
                       <span class="material-symbols-outlined">star</span
                       ><span class="material-symbols-outlined">star</span
@@ -370,7 +547,7 @@
                       - Sarah K.
                     </p>
                   </div>
-                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                  <div class="flex flex-col gap-4 p-5 md:p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
                     <div class="flex items-center text-primary">
                       <span class="material-symbols-outlined">star</span
                       ><span class="material-symbols-outlined">star</span
@@ -387,7 +564,7 @@
                       - Budi P.
                     </p>
                   </div>
-                  <div class="flex flex-col gap-4 p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
+                  <div class="flex flex-col gap-4 p-5 md:p-6 rounded-lg bg-background-light dark:bg-[#2e2116] shadow-sm">
                     <div class="flex items-center text-primary">
                       <span class="material-symbols-outlined">star</span
                       ><span class="material-symbols-outlined">star</span
@@ -408,17 +585,17 @@
               </section>
 
               <!-- Call to Action -->
-              <section class="text-center px-4 py-16">
+              <section class="text-center px-4 py-12 md:py-16">
                 <div class="flex flex-col items-center gap-4">
-                  <h2 class="text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]" >
+                  <h2 class="text-2xl md:text-3xl font-bold text-[#4A2C2A] dark:text-[#F5F0E6]" >
                     Ready for a Better Coffee Break?
                   </h2>
-                  <p class="max-w-2xl text-[#8E8E8E] dark:text-[#D6BBAA]">
+                  <p class="max-w-2xl text-[#8E8E8E] dark:text-[#D6BBAA] text-sm md:text-base">
                     Get your favorite Kopi Susu Botolan delivered straight to
                     your door. Freshness and quality guaranteed in every sip.
                   </p>
                   <a
-                    class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
+                    class="mt-4 flex w-full md:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all"
                     href="https://example.com/order"
                     target="_blank">
                     <span class="truncate">Order Yours Today</span>
@@ -427,7 +604,7 @@
               </section>
             </main>
 
-            <footer class="mt-16 border-t border-solid border-[#F5F0E6] dark:border-[#4A2C2A] py-8">
+            <footer class="mt-8 md:mt-16 border-t border-solid border-[#F5F0E6] dark:border-[#4A2C2A] py-6 md:py-8">
               <div class="flex flex-col md:flex-row justify-between items-center gap-6">
                 <!-- Logo -->
                 <div class="flex items-center gap-4 text-[#4A2C2A] dark:text-[#F5F0E6]">
@@ -526,5 +703,35 @@
         </div>
       </div>
     </div>
+    
+    <script>
+      // Mobile menu functionality
+      function toggleMobileMenu() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('open');
+      }
+      
+      function closeMobileMenu() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.remove('open');
+      }
+      
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', function(event) {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuButton = document.getElementById('mobile-menu-button');
+        
+        if (!mobileMenu.contains(event.target) && !menuButton.contains(event.target)) {
+          mobileMenu.classList.remove('open');
+        }
+      });
+      
+      // Close mobile menu on ESC key press
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+          closeMobileMenu();
+        }
+      });
+    </script>
   </body>
 </html>
